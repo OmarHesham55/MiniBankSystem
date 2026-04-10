@@ -2,7 +2,7 @@ package com;
 
 import com.account.Account;
 import com.account.SavingAccount;
-import com.client.Bank;
+import com.bank.Bank;
 import com.transaction.Transaction;
 
 import java.util.List;
